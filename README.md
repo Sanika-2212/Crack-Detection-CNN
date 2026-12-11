@@ -60,7 +60,7 @@ Crack-Detection-CNN/
 
 │   └── Negative/
 
-├── Marvellous\_CNN\_Surface\_Crack\_Detection.py
+├── CNN\_Surface\_Crack\_Detection.py
 
 ├── requirements.txt
 
@@ -220,7 +220,7 @@ Use a Python and dependency configuration compatible with the versions specified
 
 ```bash
 
-python Marvellous\_CNN\_Surface\_Crack\_Detection.py
+python CNN\_Surface\_Crack\_Detection.py
 
 ```
 
