@@ -17,8 +17,8 @@ from sklearn.metrics import confusion_matrix, classification_report
 # ------------------------------------------------------------
 
 print("=" * 70)
-print("        Marvellous Infosystems")
-print("        Industrial Surface Crack Detection using CNN")
+print("--------------------WELCOME--------------------")
+print("Industrial Surface Crack Detection System using CNN")
 print("=" * 70)
 
 ORIGINAL_DATASET = "CrackDataset"
@@ -335,7 +335,7 @@ plt.plot(history.history["accuracy"], label="Training Accuracy")
 plt.plot(history.history["val_accuracy"], label="Validation Accuracy")
 plt.xlabel("Epochs")
 plt.ylabel("Accuracy")
-plt.title("Marvellous CNN Training vs Validation Accuracy")
+plt.title("CNN Training vs Validation Accuracy")
 plt.legend()
 plt.show()
 
@@ -349,7 +349,7 @@ plt.plot(history.history["loss"], label="Training Loss")
 plt.plot(history.history["val_loss"], label="Validation Loss")
 plt.xlabel("Epochs")
 plt.ylabel("Loss")
-plt.title("Marvellous CNN Training vs Validation Loss")
+plt.title("CNN Training vs Validation Loss")
 plt.legend()
 plt.show()
 
